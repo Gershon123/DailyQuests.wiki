@@ -33,3 +33,14 @@
 * any - ignores all requirements in a quest, for example if set for apricorn tasks any harvested apricorn will count
 * pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON and HATCH_POKEMON
 * item - the id of a item. This is used for the CRAFT_ITEM task
+
+## Adding Rewards
+/quests addreward [id] [rewardtype] [name] [value]
+
+### Valid Reward Types
+* ITEM - Quests will give a item reward
+* COMMAND - Quests will execute a command when completed
+
+### Valid Values
+* Using ITEM reward type - enter the item id, for example `pixelmon:pc` or `minecraft:stone`
+* Using COMMAND reward type - enter the command, for example `give %player% stone 1` or `say %player% is cool`
