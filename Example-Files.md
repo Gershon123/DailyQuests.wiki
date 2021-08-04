@@ -32,3 +32,25 @@ Kill 10 Zubats, for category "battle", resets every hour
   "requirePermission": false
 }
 ```
+
+Catch any 10 pokemon, only 1 time
+```
+{
+  "questType": "ONE_TIME",
+  "id": "catch1",
+  "title": "Catching1",
+  "categoryId": "catching",
+  "position": 0,
+  "task": {
+    "taskType": "CATCH_POKEMON",
+    "species": "Pikachu",
+    "any": true,
+    "title": "Catching1",
+    "totalAmount": 10
+  },
+  "rewards": [],
+  "lore": [],
+  "icon": "minecraft:paper",
+  "requirePermission": false
+}
+```
