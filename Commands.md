@@ -16,6 +16,7 @@
 * HATCH_POKEMON
 * CRAFT_ITEM
 * FISHING_POKEMON
+* COOK_CURRY
 
 ## Creating Categories
 /quests createcategory [id] [category name]
@@ -34,6 +35,7 @@
 * any - ignores all requirements in a quest, for example if set for apricorn tasks any harvested apricorn will count
 * pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON, HATCH_POKEMON and FISHING_POKEMON
 * itemType - the id of a item. This is used for the CRAFT_ITEM task
+* curry - the id of the curry
 
 ## Adding Rewards
 /quests addreward [id] [rewardtype] [name] [value]
