@@ -1,11 +1,11 @@
 ## Creating Quests
 /quests create [id] [quest name] [type] [task]
 
-## Valid Types
+### Valid Types
 * REPEATABLE
 * ONE_TIME
 
-## Valid TASKS
+### Valid Tasks
 * HARVEST_APRICORN
 * CATCH_POKEMON
 * DEFEAT_POKEMON
