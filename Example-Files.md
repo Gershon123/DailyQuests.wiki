@@ -82,4 +82,5 @@ Hatch 20 eggs, requiring you first to complete a prior quest with ID hatch1. Als
   ],
   "icon": "pixelmon:lucky_egg",
   "requirePermission": true
-}```
+}
+```
