@@ -15,6 +15,7 @@
 * DEFEAT_POKEMON
 * HATCH_POKEMON
 * CRAFT_ITEM
+* FISHING_POKEMON
 
 ## Creating Categories
 /quests createcategory [id] [category name]
@@ -31,7 +32,7 @@
 * requiredQuestId - the id of another quest needed for the quest to be available
 * apricorn - the apricorn color for apricorn tasks, for example `Black`, `Red`, `Green`
 * any - ignores all requirements in a quest, for example if set for apricorn tasks any harvested apricorn will count
-* pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON and HATCH_POKEMON
+* pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON, HATCH_POKEMON and FISHING_POKEMON
 * itemType - the id of a item. This is used for the CRAFT_ITEM task
 
 ## Adding Rewards
