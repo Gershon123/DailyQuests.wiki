@@ -1,4 +1,6 @@
-**NOTE: COMMAND PARAMETERS DON'T SUPPORT SPACES, FOR EXAMPLE: `/quests create test cool quest REPEATABLE HARVEST_APRICORN` WON'T WORK**
+**NOTE: COMMAND PARAMETERS DON'T SUPPORT SPACES, FOR EXAMPLE:** 
+
+`/quests create test cool quest REPEATABLE HARVEST_APRICORN` **WON'T WORK**
 
 ## Creating Quests
 /quests create [id] [quest name] [type] [task]
