@@ -13,7 +13,23 @@
 * HARVEST_APRICORN
 * CATCH_POKEMON
 * DEFEAT_POKEMON
+* HATCH_POKEMON
 * CRAFT_ITEM
 
 ## Creating Categories
 /quests createcategory [id] [category name]
+
+## Editing Quests
+/quests edit [id] [parameter1]=[value] [parameter2]=[value] ...
+
+### Valid PARAMETERS
+* amount - X amount of stuff you need to do to complete a quest
+* title - name of quest
+* category - category id for the quest to be in
+* icon - item id for the quest icon in the menu, for example `pixelmon:pc` or `minecraft:stone`
+* position - the spot the quest appears in the category
+* requiredQuestId - the id of another quest needed for the quest to be available
+* apricorn - the apricorn color for apricorn tasks, for example `Black`, `Red`, `Green`
+* any - ignores all requirements in a quest, for example if set for apricorn tasks any harvested apricorn will count
+* pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON and HATCH_POKEMON
+* item - the id of a item. This is used for the CRAFT_ITEM task
