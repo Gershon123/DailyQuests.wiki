@@ -54,3 +54,32 @@ Catch any 10 pokemon, only 1 time
   "requirePermission": false
 }
 ```
+Hatch 20 eggs, requiring you first to complete a prior quest with ID hatch1. Also requiring the permission `dailyquests.quests.hatch2`
+```
+{
+  "questType": "ONE_TIME",
+  "id": "hatch2",
+  "title": "\u0026a\u0026lHatching II",
+  "categoryId": "hatch",
+  "position": 1,
+  "requiredQuestId": "hatch1",
+  "task": {
+    "taskType": "HATCH_POKEMON",
+    "species": "Pikachu",
+    "any": true,
+    "title": "\u0026a\u0026lHatching II",
+    "totalAmount": 20
+  },
+  "rewards": [
+    {
+      "rewardType": "COMMAND",
+      "name": "20 Coins",
+      "command": "eco add %player% 20"
+    }
+  ],
+  "lore": [
+    "\u0026e\u0026lHatch 20 Pokemon"
+  ],
+  "icon": "pixelmon:lucky_egg",
+  "requirePermission": true
+}```
