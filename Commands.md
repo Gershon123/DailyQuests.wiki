@@ -14,8 +14,10 @@
 * CATCH_POKEMON
 * DEFEAT_POKEMON
 * HATCH_POKEMON
+* BREAK_BLOCK
 * CRAFT_ITEM
 * SMELT_ITEM
+* BREW_ITEM
 * FISHING_POKEMON
 * COOK_CURRY
 
@@ -35,7 +37,7 @@
 * apricorn - the apricorn color for apricorn tasks, for example `Black`, `Red`, `Green`
 * any - ignores all requirements in a quest, for example if set for apricorn tasks any harvested apricorn will count
 * pokemon - the name of the Pokemon for a task. This is used for CATCH_POKEMON, DEFEAT_POKEMON, HATCH_POKEMON and FISHING_POKEMON
-* itemType - the id of a item. This is used for the CRAFT_ITEM and SMELT_ITEM tasks
+* itemType - the id of a item. This is used for the BREW_ITEM, CRAFT_ITEM, BREAK_BLOCK, and SMELT_ITEM tasks
 * curry - the id of the curry. This is used for the COOK_CURRY task
 
 ## Adding Rewards
